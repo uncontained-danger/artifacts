@@ -1,0 +1,12 @@
+The structure of our codebase is as follows:
+
+The "Set_Up" scripts exist to set up the dataset and respective database,
+collections. They are equivalent to our "Docker Image Statistics/Dataset" steps
+of DockerGym.
+
+The "Running_Containers" scripts are the scripts for the various runs that we
+performed on our dataset. They encompass the steps from "Launching Plugins" to
+"Packet Monitoring" of DockerGym
+
+The "Analysis" scripts perform the post-run analysis from which we got our
+results and concern the "Traffic Analysis" and "Results" steps of DockerGym.
